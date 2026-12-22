@@ -5,11 +5,12 @@
 <p align="center">
   <a href="https://meridianset.com"><img src="https://img.shields.io/badge/web-meridianset.com-c9a24b?style=flat-square" alt="Website meridianset.com"></a>
   <img src="https://img.shields.io/badge/WordPress_Plugins-6_p%C3%BAblicos-0b1d33?style=flat-square&logo=wordpress" alt="6 Public WordPress Plugins">
+  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos"><img src="https://img.shields.io/badge/Showreel_3D_%26_V%C3%ADdeo-1080p_60fps-16365c?style=flat-square" alt="Showreel 3D y Vídeo 1080p 60fps"></a>
   <img src="https://img.shields.io/badge/license-GPL--2.0-green?style=flat-square" alt="License GPL-2.0">
   <img src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square&logo=php" alt="PHP 7.4+">
 </p>
 
-25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite completa de **6 plugins WordPress ligeros, auditados y sin dependencias SaaS**.
+25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite de **6 plugins WordPress ligeros, auditados y sin dependencias SaaS**, junto a mi **[showreel de vídeos cinematográficos y 3D a medida](https://github.com/Consultor-en-IA/francesc-galimany-videos)**.
 
 ## Suite de plugins WordPress
 
@@ -45,7 +46,7 @@
 
 ## About (EN)
 
-Independent WordPress developer & AI/SEO consultant based in Cardedeu (Spain). Every repository in this suite ships with bilingual documentation, GPL-2.0 licensing, and a clean installable ZIP attached to its **Latest Release** — no SaaS lock-in or mandatory API keys. Visit **[meridianset.com](https://meridianset.com)** for support, consulting, and interactive 3D work.
+Independent WordPress developer & AI/SEO consultant based in Cardedeu (Spain). Every plugin repository in this suite ships with bilingual documentation, GPL-2.0 licensing, and a clean installable ZIP attached to its **Latest Release** — no SaaS lock-in or mandatory API keys. You can also watch my bespoke cinematic corporate & interactive 3D showreel in **[francesc-galimany-videos](https://github.com/Consultor-en-IA/francesc-galimany-videos)**, or visit **[meridianset.com](https://meridianset.com)** for support and consulting.
 
 ---
 
