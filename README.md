@@ -6,6 +6,7 @@
   <a href="https://meridianset.com"><img src="https://img.shields.io/badge/web-meridianset.com-c9a24b?style=flat-square" alt="Website meridianset.com"></a>
   <img src="https://img.shields.io/badge/WordPress_Plugins-6_p%C3%BAblicos-0b1d33?style=flat-square&logo=wordpress" alt="6 Public WordPress Plugins">
   <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos"><img src="https://img.shields.io/badge/Showreel_3D_%26_V%C3%ADdeo-1080p_60fps-16365c?style=flat-square" alt="Showreel 3D y Vídeo 1080p 60fps"></a>
+  <a href="https://web.meridianset.com/juegos-personalizados/shambhala-stage/"><img src="https://img.shields.io/badge/Demo_3D-Jugar_en_vivo-c9a24b?style=flat-square" alt="Demo 3D Jugar en vivo"></a>
   <img src="https://img.shields.io/badge/license-GPL--2.0-green?style=flat-square" alt="License GPL-2.0">
   <img src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square&logo=php" alt="PHP 7.4+">
 </p>
@@ -40,6 +41,22 @@
 | Hoteles | Restaurantes | Càmpings |
 | :---: | :---: | :---: |
 | <a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-hotels.jpg" alt="Vídeo cinematográfico para hoteles" width="100%"></a><br><a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=nKQLC0uKWhU"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-restaurants.jpg" alt="Vídeo cinematográfico para restaurantes" width="100%"></a><br><a href="https://www.youtube.com/watch?v=nKQLC0uKWhU">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-campings.jpg" alt="Vídeo cinematográfico para càmpings" width="100%"></a><br><a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ">▶ Ver en YouTube</a> |
+
+## Juego 3D interactivo para WordPress (Demo en vivo)
+
+<p align="center">
+  <a href="https://web.meridianset.com/juegos-personalizados/shambhala-stage/">
+    <img src="https://raw.githubusercontent.com/Consultor-en-IA/shambhala-templo-cambiante/main/docs/hero-demo.png" alt="Jugar demo en vivo — Shambhala El Templo Cambiante" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://web.meridianset.com/juegos-personalizados/shambhala-stage/"><strong>▶ Jugar demo real en navegador (PC y móvil)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Consultor-en-IA/shambhala-templo-cambiante"><strong>Ver escaparate y enfoque comercial</strong></a>
+</p>
+
+<sub>Demo de gamificación 3D (Three.js + UE5 + Blender) diseñada para <strong>aumentar el tiempo de estancia en web</strong> y <strong>facilitar reseñas opcionales en Google Maps</strong>.</sub>
 
 ## Principios técnicos
 
