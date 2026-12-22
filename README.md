@@ -34,8 +34,12 @@
 <p align="center">
   <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos"><strong>Ver repositorio y escenas destacadas</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos/releases/download/v1.0.0/Videos-cinematografics-a-mida.mp4"><strong>▶ Ver / Descargar vídeo completo Full HD (1080p · 60 fps · 48 s)</strong></a>
+  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos/releases/download/v1.0.0/Videos-cinematografics-a-mida.mp4"><strong>▶ Ver / Descargar showreel Full HD (1080p · 60 fps · 48 s)</strong></a>
 </p>
+
+| Hoteles | Restaurantes | Càmpings |
+| :---: | :---: | :---: |
+| <a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-hotels.jpg" alt="Vídeo cinematográfico para hoteles" width="100%"></a><br><a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=nKQLC0uKWhU"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-restaurants.jpg" alt="Vídeo cinematográfico para restaurantes" width="100%"></a><br><a href="https://www.youtube.com/watch?v=nKQLC0uKWhU">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-campings.jpg" alt="Vídeo cinematográfico para càmpings" width="100%"></a><br><a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ">▶ Ver en YouTube</a> |
 
 ## Principios técnicos
 
