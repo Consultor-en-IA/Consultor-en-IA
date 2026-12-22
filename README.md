@@ -1,0 +1,38 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Francesc Galimany — WordPress Plugins Suite" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://meridianset.com"><img src="https://img.shields.io/badge/web-meridianset.com-c9a24b?style=flat-square" alt="Website meridianset.com"></a>
+  <img src="https://img.shields.io/badge/WordPress_Plugins-6_p%C3%BAblicos-0b1d33?style=flat-square&logo=wordpress" alt="6 Public WordPress Plugins">
+  <img src="https://img.shields.io/badge/license-GPL--2.0-green?style=flat-square" alt="License GPL-2.0">
+  <img src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square&logo=php" alt="PHP 7.4+">
+</p>
+
+25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite completa de **6 plugins WordPress ligeros, auditados y sin dependencias SaaS**.
+
+## Suite de plugins WordPress
+
+| Plugin | Categoría | Qué hace | Release |
+| :--- | :--- | :--- | :---: |
+| **[wp-security-hardening-pro](https://github.com/Consultor-en-IA/wp-security-hardening-pro)** | Seguridad / Hardening | WAF temprano, rate limiting de login, 2FA TOTP AES-256-GCM, escáner de subidas, cabeceras de seguridad e integridad de archivos. | [`v1.9.0`](https://github.com/Consultor-en-IA/wp-security-hardening-pro/releases/tag/v1.9.0) |
+| **[galimany-clone-premium](https://github.com/Consultor-en-IA/galimany-clone-premium)** | Backups y Migración | Copias ZIP privadas fuera de webroot, cifrado AES-256, manifiesto SHA-256 por archivo, swap InnoDB en staging y modo recuperación. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-clone-premium/releases/tag/v2.1.0) |
+| **[galimany-website-doctor](https://github.com/Consultor-en-IA/galimany-website-doctor)** | Auditoría y CWV | Auditoría bilingüe (ES/CA): Core Web Vitals, PageSpeed Insights, CrUX, motor Chrome real, SEO técnico, seguridad y descubrimiento agéntico. | [`v1.4.0`](https://github.com/Consultor-en-IA/galimany-website-doctor/releases/tag/v1.4.0) |
+| **[galimany-ai-visibility](https://github.com/Consultor-en-IA/galimany-ai-visibility)** | Visibilidad IA / GEO | `llms.txt` dinámico, catálogo AI/ARD, herramientas WebMCP, control de bots IA en `robots.txt`, IndexNow y analítica de tráfico IA. | [`v2.0.0`](https://github.com/Consultor-en-IA/galimany-ai-visibility/releases/tag/v2.0.0) |
+| **[galimany-visit-stats](https://github.com/Consultor-en-IA/galimany-visit-stats)** | Analítica Privacy-First | Visitas, sesiones, recorridos, UTMs y conversiones reales (WPForms, CF7, Elementor, Formidable) con exportación CSV y sin cookies de terceros. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-visit-stats/releases/tag/v2.1.0) |
+| **[francesc-galimany-xat](https://github.com/Consultor-en-IA/francesc-galimany-xat)** | Chat Guiado sin API | Chat de preguntas y respuestas con avatar en vídeo, voz Web Speech API, búsqueda por palabras clave, constructor en Admin y soporte WebMCP. | [`v2.0.0`](https://github.com/Consultor-en-IA/francesc-galimany-xat/releases/tag/v2.0.0) |
+
+## Principios técnicos
+
+- **Sin suscripciones ni APIs obligatorias:** Funcionamiento 100 % autogestionado en tu propio WordPress.
+- **Privacidad y seguridad por diseño:** Sin rastreadores de terceros, escape estricto y sanitización nativa de WordPress.
+- **ZIP listo para instalar en cada Release:** Descarga la última versión desde el enlace de la tabla y súbela en *Plugins → Añadir nuevo → Subir plugin*.
+- **Desinstalación limpia:** Cada plugin incluye `uninstall.php` para no dejar residuos en la base de datos.
+
+## About (EN)
+
+Independent WordPress developer & AI/SEO consultant based in Cardedeu (Spain). Every repository in this suite ships with bilingual documentation, GPL-2.0 licensing, and a clean installable ZIP attached to its **Latest Release** — no SaaS lock-in or mandatory API keys. Visit **[meridianset.com](https://meridianset.com)** for support, consulting, and interactive 3D work.
+
+---
+
+**Francesc Galimany** · [meridianset.com](https://meridianset.com) · 657 833 081
