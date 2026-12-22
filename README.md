@@ -13,17 +13,6 @@
 
 25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite de **6 plugins WordPress ligeros, auditados y sin dependencias SaaS**, junto a mi **[showreel de vídeos cinematográficos y 3D a medida](https://github.com/Consultor-en-IA/francesc-galimany-videos)**.
 
-## Suite de plugins WordPress
-
-| Plugin | Categoría | Qué hace | Release |
-| :--- | :--- | :--- | :---: |
-| **[wp-security-hardening-pro](https://github.com/Consultor-en-IA/wp-security-hardening-pro)** | Seguridad / Hardening | WAF temprano, rate limiting de login, 2FA TOTP AES-256-GCM, escáner de subidas, cabeceras de seguridad e integridad de archivos. | [`v1.9.0`](https://github.com/Consultor-en-IA/wp-security-hardening-pro/releases/tag/v1.9.0) |
-| **[galimany-clone-premium](https://github.com/Consultor-en-IA/galimany-clone-premium)** | Backups y Migración | Copias ZIP privadas fuera de webroot, cifrado AES-256, manifiesto SHA-256 por archivo, swap InnoDB en staging y modo recuperación. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-clone-premium/releases/tag/v2.1.0) |
-| **[galimany-website-doctor](https://github.com/Consultor-en-IA/galimany-website-doctor)** | Auditoría y CWV | Auditoría bilingüe (ES/CA): Core Web Vitals, PageSpeed Insights, CrUX, motor Chrome real, SEO técnico, seguridad y descubrimiento agéntico. | [`v1.4.0`](https://github.com/Consultor-en-IA/galimany-website-doctor/releases/tag/v1.4.0) |
-| **[galimany-ai-visibility](https://github.com/Consultor-en-IA/galimany-ai-visibility)** | Visibilidad IA / GEO | `llms.txt` dinámico, catálogo AI/ARD, herramientas WebMCP, control de bots IA en `robots.txt`, IndexNow y analítica de tráfico IA. | [`v2.0.0`](https://github.com/Consultor-en-IA/galimany-ai-visibility/releases/tag/v2.0.0) |
-| **[galimany-visit-stats](https://github.com/Consultor-en-IA/galimany-visit-stats)** | Analítica Privacy-First | Visitas, sesiones, recorridos, UTMs y conversiones reales (WPForms, CF7, Elementor, Formidable) con exportación CSV y sin cookies de terceros. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-visit-stats/releases/tag/v2.1.0) |
-| **[francesc-galimany-xat](https://github.com/Consultor-en-IA/francesc-galimany-xat)** | Chat Guiado sin API | Chat de preguntas y respuestas con avatar en vídeo, voz Web Speech API, búsqueda por palabras clave, constructor en Admin y soporte WebMCP. | [`v2.0.0`](https://github.com/Consultor-en-IA/francesc-galimany-xat/releases/tag/v2.0.0) |
-
 ## Vídeos cinematográficos y experiencias 3D
 
 <p align="center">
@@ -41,6 +30,26 @@
 | Hoteles | Restaurantes | Càmpings |
 | :---: | :---: | :---: |
 | <a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-hotels.jpg" alt="Vídeo cinematográfico para hoteles" width="100%"></a><br><a href="https://www.youtube.com/watch?v=qTKjLs1ydsQ">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=nKQLC0uKWhU"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-restaurants.jpg" alt="Vídeo cinematográfico para restaurantes" width="100%"></a><br><a href="https://www.youtube.com/watch?v=nKQLC0uKWhU">▶ Ver en YouTube</a> | <a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ"><img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/poster-campings.jpg" alt="Vídeo cinematográfico para càmpings" width="100%"></a><br><a href="https://www.youtube.com/watch?v=3XFw3Y5JYeQ">▶ Ver en YouTube</a> |
+
+## Qué puedo hacer por tu empresa
+
+- **Aplicaciones 3D para reservas, experiencias y juegos** — el cliente explora y elige antes de llegar: parcelas de camping, butacas, espacios y productos en 3D interactivo. Desde 495 €.
+- **Vídeos cinematográficos para anuncios profesionales** — un minuto que vende tu negocio, hecho a partir de 10 fotos, sin rodaje. 30 s por 495 € y 60 s por 895 €, en horizontal y vertical.
+- **Aplicaciones web a medida** — herramientas, calculadoras, reservas y automatizaciones integradas en tu web.
+- **SEO y GEO técnico** — que te encuentren en Google y que las IA te citen cuando alguien pregunta por tu sector.
+
+Más ejemplos y precios en **[meridianset.com](https://meridianset.com)** · Francesc Galimany · 657 833 081
+
+## Suite de plugins WordPress
+
+| Plugin | Categoría | Qué hace | Release |
+| :--- | :--- | :--- | :---: |
+| **[wp-security-hardening-pro](https://github.com/Consultor-en-IA/wp-security-hardening-pro)** | Seguridad / Hardening | WAF temprano, rate limiting de login, 2FA TOTP AES-256-GCM, escáner de subidas, cabeceras de seguridad e integridad de archivos. | [`v1.9.0`](https://github.com/Consultor-en-IA/wp-security-hardening-pro/releases/tag/v1.9.0) |
+| **[galimany-clone-premium](https://github.com/Consultor-en-IA/galimany-clone-premium)** | Backups y Migración | Copias ZIP privadas fuera de webroot, cifrado AES-256, manifiesto SHA-256 por archivo, swap InnoDB en staging y modo recuperación. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-clone-premium/releases/tag/v2.1.0) |
+| **[galimany-website-doctor](https://github.com/Consultor-en-IA/galimany-website-doctor)** | Auditoría y CWV | Auditoría bilingüe (ES/CA): Core Web Vitals, PageSpeed Insights, CrUX, motor Chrome real, SEO técnico, seguridad y descubrimiento agéntico. | [`v1.4.0`](https://github.com/Consultor-en-IA/galimany-website-doctor/releases/tag/v1.4.0) |
+| **[galimany-ai-visibility](https://github.com/Consultor-en-IA/galimany-ai-visibility)** | Visibilidad IA / GEO | `llms.txt` dinámico, catálogo AI/ARD, herramientas WebMCP, control de bots IA en `robots.txt`, IndexNow y analítica de tráfico IA. | [`v2.0.0`](https://github.com/Consultor-en-IA/galimany-ai-visibility/releases/tag/v2.0.0) |
+| **[galimany-visit-stats](https://github.com/Consultor-en-IA/galimany-visit-stats)** | Analítica Privacy-First | Visitas, sesiones, recorridos, UTMs y conversiones reales (WPForms, CF7, Elementor, Formidable) con exportación CSV y sin cookies de terceros. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-visit-stats/releases/tag/v2.1.0) |
+| **[francesc-galimany-xat](https://github.com/Consultor-en-IA/francesc-galimany-xat)** | Chat Guiado sin API | Chat de preguntas y respuestas con avatar en vídeo, voz Web Speech API, búsqueda por palabras clave, constructor en Admin y soporte WebMCP. | [`v2.0.0`](https://github.com/Consultor-en-IA/francesc-galimany-xat/releases/tag/v2.0.0) |
 
 ## Juego 3D interactivo para WordPress (Demo en vivo)
 
