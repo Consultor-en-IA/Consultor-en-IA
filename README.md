@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://meridianset.com"><img src="https://img.shields.io/badge/web-meridianset.com-c9a24b?style=flat-square" alt="Website meridianset.com"></a>
-  <img src="https://img.shields.io/badge/WordPress_Plugins-8_p%C3%BAblicos-0b1d33?style=flat-square&logo=wordpress" alt="8 Public WordPress Plugins">
+  <img src="https://img.shields.io/badge/WordPress_Plugins-9_p%C3%BAblicos-0b1d33?style=flat-square&logo=wordpress" alt="9 Public WordPress Plugins">
   <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos"><img src="https://img.shields.io/badge/Showreel_3D_%26_V%C3%ADdeo-1080p_60fps-16365c?style=flat-square" alt="Showreel 3D y Vídeo 1080p 60fps"></a>
   <a href="https://web.meridianset.com/juegos-personalizados/shambhala-stage/"><img src="https://img.shields.io/badge/Demo_3D-Jugar_en_vivo-c9a24b?style=flat-square" alt="Demo 3D Jugar en vivo"></a>
   <img src="https://img.shields.io/badge/license-GPL--2.0-green?style=flat-square" alt="License GPL-2.0">
   <img src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square&logo=php" alt="PHP 7.4+">
 </p>
 
-25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite de **8 plugins WordPress ligeros, auditados y sin dependencias SaaS**, junto a mi **[showreel de vídeos cinematográficos y 3D a medida](https://github.com/Consultor-en-IA/francesc-galimany-videos)**.
+25 años dedicados al diseño web, 10 años especializados en **SEO / GEO**, 3 años en **Inteligencia Artificial** y el último año creando **experiencias 3D interactivas**. Aquí tienes mi suite de **9 plugins y herramientas WordPress ligeros, auditados y sin dependencias SaaS**, junto a mi **[showreel de vídeos cinematográficos y 3D a medida](https://github.com/Consultor-en-IA/francesc-galimany-videos)**.
 
 ## Vídeos cinematográficos y experiencias 3D
 
@@ -46,6 +46,7 @@ Más ejemplos y precios en **[meridianset.com](https://meridianset.com)** · Fra
 | :--- | :--- | :--- | :---: |
 | **[wp-security-hardening-pro](https://github.com/Consultor-en-IA/wp-security-hardening-pro)** | Seguridad / Hardening | WAF temprano, rate limiting de login, 2FA TOTP AES-256-GCM, escáner de subidas, cabeceras de seguridad e integridad de archivos. | [`v1.9.0`](https://github.com/Consultor-en-IA/wp-security-hardening-pro/releases/tag/v1.9.0) |
 | **[galimany-clone-premium](https://github.com/Consultor-en-IA/galimany-clone-premium)** | Backups y Migración | Copias ZIP privadas fuera de webroot, cifrado AES-256, manifiesto SHA-256 por archivo, swap InnoDB en staging y modo recuperación. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-clone-premium/releases/tag/v2.1.0) |
+| **[galimany-wp-rescue](https://github.com/Consultor-en-IA/galimany-wp-rescue)** | Rescate Standalone | Kit de recuperación de emergencia independiente (sin cargar WordPress): diagnóstico por evidencia, validación PHP offline, reparación de core por checksums y cuarentena reversible. | [`v3.1.0`](https://github.com/Consultor-en-IA/galimany-wp-rescue/releases/tag/v3.1.0) |
 | **[galimany-website-doctor](https://github.com/Consultor-en-IA/galimany-website-doctor)** | Auditoría y CWV | Auditoría bilingüe (ES/CA): Core Web Vitals, PageSpeed Insights, CrUX, motor Chrome real, SEO técnico, seguridad y descubrimiento agéntico. | [`v1.4.0`](https://github.com/Consultor-en-IA/galimany-website-doctor/releases/tag/v1.4.0) |
 | **[galimany-ai-visibility](https://github.com/Consultor-en-IA/galimany-ai-visibility)** | Visibilidad IA / GEO | `llms.txt` dinámico, catálogo AI/ARD, herramientas WebMCP, control de bots IA en `robots.txt`, IndexNow y analítica de tráfico IA. | [`v2.0.0`](https://github.com/Consultor-en-IA/galimany-ai-visibility/releases/tag/v2.0.0) |
 | **[galimany-search-for-agents](https://github.com/Consultor-en-IA/galimany-search-for-agents)** | Buscador Agéntico / GEO | Buscador local para agentes IA (`/.well-known/search` y REST), fragmentos en Markdown/JSON, sinónimos ES/CA/EN y analítica de consultas IA sin APIs externas. | [`v1.2.0`](https://github.com/Consultor-en-IA/galimany-search-for-agents/releases/tag/v1.2.0) |
