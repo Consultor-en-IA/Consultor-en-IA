@@ -22,6 +22,20 @@
 | **[galimany-visit-stats](https://github.com/Consultor-en-IA/galimany-visit-stats)** | Analítica Privacy-First | Visitas, sesiones, recorridos, UTMs y conversiones reales (WPForms, CF7, Elementor, Formidable) con exportación CSV y sin cookies de terceros. | [`v2.1.0`](https://github.com/Consultor-en-IA/galimany-visit-stats/releases/tag/v2.1.0) |
 | **[francesc-galimany-xat](https://github.com/Consultor-en-IA/francesc-galimany-xat)** | Chat Guiado sin API | Chat de preguntas y respuestas con avatar en vídeo, voz Web Speech API, búsqueda por palabras clave, constructor en Admin y soporte WebMCP. | [`v2.0.0`](https://github.com/Consultor-en-IA/francesc-galimany-xat/releases/tag/v2.0.0) |
 
+## Vídeos cinematográficos y experiencias 3D
+
+<p align="center">
+  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos">
+    <img src="https://raw.githubusercontent.com/Consultor-en-IA/francesc-galimany-videos/main/assets/showreel-preview.gif" alt="Vídeos cinematogràfics a mida — Showreel 3D" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos"><strong>Ver repositorio y escenas destacadas</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Consultor-en-IA/francesc-galimany-videos/releases/download/v1.0.0/Videos-cinematografics-a-mida.mp4"><strong>▶ Ver / Descargar vídeo completo Full HD (1080p · 60 fps · 48 s)</strong></a>
+</p>
+
 ## Principios técnicos
 
 - **Sin suscripciones ni APIs obligatorias:** Funcionamiento 100 % autogestionado en tu propio WordPress.
